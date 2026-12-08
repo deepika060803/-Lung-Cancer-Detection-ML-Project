@@ -133,4 +133,4 @@ pillow
 ## 👩‍💻 Author
 
 **Deepika G**  
-GitHub: [@deepikag123](https://github.com/deepikag123)
+GitHub: [@deepikag123](https://github.com/deepika060803)
